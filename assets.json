@@ -1,0 +1,9 @@
+{
+  "assets": [
+    {
+      "name": "bg_game",
+      "type": "bg",
+      "prompt": "Codex-generated bg for CrownJesterJoke"
+    }
+  ]
+}
