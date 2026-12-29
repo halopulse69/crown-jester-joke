@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CrownJesterJoke" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/window_splash</item>
+        <item name="android:statusBarColor">#000B0B0F</item>
+        <item name="android:navigationBarColor">#000B0B0F</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

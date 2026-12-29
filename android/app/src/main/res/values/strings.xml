@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Crown Jester Joke</string>
+
+    <string name="splash_title_top">CROWN JESTER</string>
+    <string name="splash_title_bottom">JOKE</string>
+    <string name="splash_subtitle">RELIC RESTORATION ARCHIVE</string>
+    <string name="splash_loading">LOADING</string>
+    <string name="cd_emblem">Treasury emblem</string>
+    <string name="cd_back">Return to the menu</string>
+    <string name="cd_pause">PAUSE</string>
+    <string name="cd_relic">%1$s %2$s with the %3$s crest</string>
+
+    <string name="menu_title">CROWN JESTER JOKE</string>
+    <string name="menu_tagline">SORT THE ROYAL RELICS BEFORE THE CLOCK RUNS OUT</string>
+    <string name="menu_rank">CURATOR RANK · %1$s</string>
+    <string name="menu_hint">THREE CASES · ONE MATCH · NINETY SECONDS</string>
+    <string name="menu_empty">NO RELICS CATALOGUED YET · FILE YOUR FIRST EXHIBIT</string>
+    <string name="play">PLAY</string>
+    <string name="collection">COLLECTION</string>
+    <string name="rules">RULES</string>
+    <string name="settings">SETTINGS</string>
+
+    <string name="rank_apprentice">APPRENTICE</string>
+    <string name="rank_archivist">ARCHIVIST</string>
+    <string name="rank_curator">CURATOR</string>
+    <string name="rank_grand_curator">GRAND CURATOR</string>
+
+    <string name="stat_best_score">BEST SCORE</string>
+    <string name="stat_relics_filed">RELICS FILED</string>
+    <string name="stat_archive">ARCHIVE</string>
+    <string name="stat_best_streak">BEST STREAK</string>
+    <string name="stat_accuracy">ACCURACY</string>
+    <string name="stat_filed">FILED</string>
+    <string name="stat_streak">STREAK</string>
+    <string name="stat_restored">RESTORED</string>
+    <string name="archive_value">%1$d/%2$d</string>
+    <string name="accuracy_value">%1$d%%</string>
+    <string name="streak_value">x%1$d</string>
+
+    <string name="game_clock">CLOCK</string>
+    <string name="game_score">SCORE</string>
+    <string name="game_time_format">%1$02d:%2$02d</string>
+    <string name="game_mistakes_state">%1$d of %2$d mistakes used</string>
+    <string name="badge_tarnished">TARNISHED</string>
+    <string name="vault">VAULT</string>
+    <string name="vault_sub">FORGERIES ONLY</string>
+    <string name="case_held">HELD %1$d</string>
+    <string name="case_state">holds %1$d exhibits</string>
+    <string name="hint_file">FILE THE RELIC IN THE MATCHING CASE</string>
+    <string name="hint_polish">POLISH IT BEFORE FILING</string>
+    <string name="action_flip">FLIP</string>
+    <string name="action_restore">RESTORE</string>
+    <string name="banner_rotation">CASES RE-LABELLED</string>
+    <string name="state_tarnished">tarnished</string>
+    <string name="state_restored">restored</string>
+    <string name="state_restore_disabled">disabled, relic already restored</string>
+
+    <string name="chip_material">MATERIAL</string>
+    <string name="chip_crest">CREST</string>
+    <string name="chip_era">ERA</string>
+    <string name="chip_unknown">HIDDEN</string>
+    <string name="chip_format">%1$s · %2$s</string>
+
+    <string name="material_gilt">GILT</string>
+    <string name="material_silver">SILVER</string>
+    <string name="material_jade">JADE</string>
+    <string name="material_bronze">BRONZE</string>
+    <string name="crest_lion">LION</string>
+    <string name="crest_falcon">FALCON</string>
+    <string name="crest_rose">ROSE</string>
+    <string name="crest_stag">STAG</string>
+    <string name="era_dawn">DAWN</string>
+    <string name="era_regency">REGENCY</string>
+    <string name="era_twilight">TWILIGHT</string>
+    <string name="shape_crown">CROWN</string>
+    <string name="shape_chalice">CHALICE</string>
+    <string name="shape_sceptre">SCEPTRE</string>
+    <string name="shape_signet">SIGNET</string>
+    <string name="shape_orb">ORB</string>
+
+    <string name="over_clock_title">GALLERY CLOSED</string>
+    <string name="over_mistakes_title">CURATOR DISMISSED</string>
+    <string name="over_clock_sub">THE DOORS OPEN IN THE MORNING</string>
+    <string name="over_mistakes_sub">THE BOARD WILL REVIEW YOUR FILINGS</string>
+    <string name="over_summary">RANK %1$s · ARCHIVE %2$d/%3$d</string>
+    <string name="over_empty">NOTHING REACHED THE CASES THIS SHIFT</string>
+    <string name="new_record">NEW ARCHIVE RECORD</string>
+    <string name="new_entries">%1$d NEW ENTRIES CATALOGUED</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+
+    <string name="archive_title">RELIC ARCHIVE</string>
+    <string name="archive_progress">%1$d / %2$d CATALOGUED</string>
+    <string name="archive_locked">NOT YET ACQUIRED</string>
+    <string name="archive_empty">THE CASES ARE EMPTY · FILE RELICS TO BUILD THE ARCHIVE</string>
+
+    <string name="rules_title">CURATOR BRIEFING</string>
+    <string name="rules_subtitle">HOUSE RULES OF THE WING</string>
+    <string name="rule_1_title">READ THE PIECE</string>
+    <string name="rule_1_body">Material, crest and era are printed on the dossier strip. The era stays hidden until you turn the piece over.</string>
+    <string name="rule_2_title">POLISH FIRST</string>
+    <string name="rule_2_body">A tarnished relic filed as it is counts as a mistake. Restore it with two polish passes.</string>
+    <string name="rule_3_title">ONE CASE FITS</string>
+    <string name="rule_3_body">Exactly one case matches each genuine relic. Forgeries belong in the vault.</string>
+    <string name="rule_4_title">MIND THE CLOCK</string>
+    <string name="rule_4_body">A wrong filing costs six seconds, and three mistakes close the wing.</string>
+    <string name="legend_materials">MATERIALS</string>
+    <string name="legend_crests">CRESTS</string>
+    <string name="legend_eras">ERAS</string>
+
+    <string name="settings_title">GALLERY SETTINGS</string>
+    <string name="settings_subtitle">HOW THE WING RUNS</string>
+    <string name="setting_rotation">CASE ROTATION</string>
+    <string name="setting_rotation_sub">CABINETS RE-LABEL EVERY TWENTY SECONDS</string>
+    <string name="setting_round">ROUND LENGTH</string>
+    <string name="round_standard">STANDARD 90S</string>
+    <string name="round_extended">EXTENDED 120S</string>
+    <string name="settings_summary">BEST SCORE %1$d · ARCHIVE %2$d/%3$d</string>
+    <string name="clear_archive">CLEAR ARCHIVE</string>
+    <string name="clear_dialog_title">CLEAR ARCHIVE</string>
+    <string name="clear_dialog_body">This erases every catalogued relic, the best score and the filing record.</string>
+    <string name="clear_confirm">CLEAR</string>
+    <string name="clear_keep">KEEP</string>
+    <string name="state_on">on</string>
+    <string name="state_off">off</string>
+
+    <string name="pause_title">PAUSED</string>
+    <string name="pause_score">SCORE %1$d</string>
+    <string name="pause_clock">CLOCK %1$02d:%2$02d</string>
+    <string name="pause_resume">RESUME</string>
+</resources>
